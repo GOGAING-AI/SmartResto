@@ -1,0 +1,28 @@
+﻿ID_Plat,ID_Menu,Nom_Plat,Type_Plat,Categorie,Prix_Plat,Popularite,Disponible,Description_Nutritionnelle,Regime,Temps_Preparation_Min
+PLT-001,MNU-001,Ndolé au poisson fumé,Plat Principal,Traditionnel,2500.0,82,True,"Riche en protéines, faible en glucides",Standard,30
+PLT-002,MNU-002,Ndolé aux crevettes,Plat Principal,Traditionnel,3000.0,32,True,Source de vitamines B et C,Standard,15
+PLT-003,MNU-003,Poulet DG,Plat Principal,Traditionnel,3500.0,87,True,Riche en oméga-3 et minéraux,Halal,10
+PLT-004,MNU-004,Eru with water fufu,Plat Principal,Traditionnel,2800.0,4,True,Source de vitamines B et C,Végétarien,10
+PLT-005,MNU-005,Koki aux haricots,Plat Principal,Traditionnel,2000.0,72,True,Haute valeur énergétique,Standard,40
+PLT-006,MNU-001,Mbongo tchobi,Plat Principal,Traditionnel,3200.0,29,False,Riche en oméga-3 et minéraux,Halal,10
+PLT-007,MNU-002,Okok (Gnougnou),Plat Principal,Traditionnel,2200.0,98,True,Haute valeur énergétique,Halal,35
+PLT-008,MNU-003,Achu soup,Plat Principal,Traditionnel,2500.0,36,True,Source de vitamines B et C,Halal,15
+PLT-009,MNU-004,Beignets haricots (Koki),Entrée,Traditionnel,500.0,12,False,"Riche en protéines, faible en glucides",Halal,35
+PLT-010,MNU-005,Plantain braisé,Accompagnement,Traditionnel,500.0,78,True,"Riche en protéines, faible en glucides",Standard,45
+PLT-011,MNU-001,Miondo (bâton de manioc),Accompagnement,Traditionnel,300.0,69,True,"Équilibré, apport calorique modéré",Standard,30
+PLT-012,MNU-002,Riz sauce tomate,Plat Principal,Courant,1500.0,81,True,Riche en oméga-3 et minéraux,Végétarien,15
+PLT-013,MNU-003,Poulet braisé + plantain,Plat Principal,Courant,2500.0,6,True,Riche en fibres et antioxydants,Standard,25
+PLT-014,MNU-004,Poisson braisé + miondo,Plat Principal,Courant,2800.0,13,False,Riche en fibres et antioxydants,Halal,35
+PLT-015,MNU-005,Spaghetti bolognaise,Plat Principal,Moderne,1800.0,21,True,Riche en fibres et antioxydants,Végétarien,30
+PLT-016,MNU-001,Pizza margherita,Plat Principal,Moderne,4000.0,90,True,Riche en oméga-3 et minéraux,Standard,20
+PLT-017,MNU-002,Burger SmartResto,Plat Principal,Moderne,3000.0,69,True,Source de vitamines B et C,Halal,40
+PLT-018,MNU-003,Salade niçoise,Entrée,Moderne,1500.0,35,True,Haute valeur énergétique,Halal,10
+PLT-019,MNU-004,Tilapia grillé sauce gombo,Plat Principal,Courant,3000.0,30,True,Riche en fibres et antioxydants,Halal,30
+PLT-020,MNU-005,Macabo bouilli + sauce arachide,Plat Principal,Traditionnel,1800.0,9,True,Riche en oméga-3 et minéraux,Standard,35
+PLT-021,MNU-001,Brochettes de bœuf,Plat Principal,Courant,1500.0,28,False,"Équilibré, apport calorique modéré",Standard,45
+PLT-022,MNU-002,Thiéboudienne (riz au poisson),Plat Principal,Courant,2500.0,19,True,Source de vitamines B et C,Végétarien,30
+PLT-023,MNU-003,Soupe de canard,Plat Principal,Courant,3500.0,96,False,Riche en oméga-3 et minéraux,Halal,35
+PLT-024,MNU-004,Tarte aux fruits tropicaux,Dessert,Moderne,1200.0,29,True,Riche en oméga-3 et minéraux,Halal,15
+PLT-025,MNU-005,Beignets dorés au miel,Dessert,Courant,800.0,97,True,"Riche en protéines, faible en glucides",Végétarien,20
+PLT-026,MNU-001,Glace à la noix de coco,Dessert,Moderne,1000.0,88,False,Riche en oméga-3 et minéraux,Standard,40
+PLT-027,MNU-002,Salade de fruits tropicaux,Dessert,Courant,900.0,49,False,Riche en oméga-3 et minéraux,Halal,10

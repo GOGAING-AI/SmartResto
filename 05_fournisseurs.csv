@@ -1,0 +1,11 @@
+﻿ID_Fournisseur,Nom_Fournisseur,Contact_Nom,Contact_Prenom,Ville,Quartier,Telephone,Email,Actif
+FRN-001,Marché Central Douala,Dongmo,Cedric,Douala,Akwa,+237 699 111 001,cedric.dongmo33@gmail.com,True
+FRN-002,Marché Mokolo Yaoundé,Djomkam,Rodrigue,Yaoundé,Mokolo,+237 699 222 002,rodrigue.djomkam55@hotmail.com,True
+FRN-003,Société Agropastorale SARL,Kamga,Baudouin,Bafoussam,Centre,+237 699 333 003,baudouin.kamga43@yahoo.fr,True
+FRN-004,SOCAPALM Distribution,Ateba,Kevin,Douala,Bonabéri,+237 699 444 004,kevin.ateba21@orange.cm,True
+FRN-005,Coopérative Pêcheurs Limbé,Fobang,Florence,Limbé,Malende,+237 699 555 005,florence.fobang55@camtel.cm,True
+FRN-006,Ferme Avicole Bafang,Fotso,Jean-Paul,Bafang,Centre,+237 699 666 006,jeanpaul.fotso10@yahoo.fr,True
+FRN-007,Brasseries du Cameroun Dist.,Feze,Axel,Douala,Bassa,+237 699 777 007,axel.feze48@camtel.cm,True
+FRN-008,SABC (Boissons),Kouam,Florence,Douala,Bassa,+237 699 888 008,florence.kouam56@yahoo.fr,True
+FRN-009,Grossiste Ali Import-Export,Ebanda,Baudouin,Douala,New Bell,+237 699 999 009,baudouin.ebanda47@gmail.com,True
+FRN-010,Ranch Adamaoua Viandes,Owono,Bertrand,Ngaoundéré,Centre,+237 699 000 010,bertrand.owono88@yahoo.fr,True

@@ -1,0 +1,41 @@
+﻿ID_Ingredient,Nom_Ingredient,Quantite_Actuelle,Unite_Mesure,Prix_Unitaire,Seuil_Alerte_Stock,Date_Peremption,Fournisseur_Principal
+ING-001,Ndolé (feuilles amères),30.46,kg,1500.0,5.19,2026-01-18,SABC (Boissons)
+ING-002,Arachides décortiquées,40.79,kg,1200.0,9.2,2025-09-11,SOCAPALM Distribution
+ING-003,Crevettes séchées,4.11,kg,4000.0,2.51,2026-07-22,SOCAPALM Distribution
+ING-004,Poisson fumé machoiron,10.37,kg,3500.0,6.71,2026-12-26,Marché Central Douala
+ING-005,Huile de palme rouge,28.3,L,800.0,3.83,2025-12-05,Marché Mokolo Yaoundé
+ING-006,Piment rouge frais,20.24,kg,600.0,6.11,2026-05-13,SOCAPALM Distribution
+ING-007,Oignons locaux,39.16,kg,400.0,6.31,2026-08-08,Ranch Adamaoua Viandes
+ING-008,Tomates fraîches,38.16,kg,500.0,5.78,2026-02-21,SOCAPALM Distribution
+ING-009,Ail frais,15.93,kg,1500.0,2.75,2025-12-29,Brasseries du Cameroun Dist.
+ING-010,Gingembre,37.63,kg,1000.0,5.29,2025-02-25,Marché Mokolo Yaoundé
+ING-011,Plantains mûrs,15.49,kg,300.0,2.48,2025-04-22,SOCAPALM Distribution
+ING-012,Plantains verts,17.61,kg,250.0,3.53,2025-05-24,Brasseries du Cameroun Dist.
+ING-013,Manioc frais,15.63,kg,200.0,3.47,2025-03-19,SABC (Boissons)
+ING-014,Igname,59.79,kg,350.0,8.46,2025-04-11,Marché Central Douala
+ING-015,Macabo,36.19,kg,300.0,7.22,2025-01-16,Marché Mokolo Yaoundé
+ING-016,Riz parfumé 5% thaïlandais,66.03,kg,600.0,9.41,2025-06-20,Brasseries du Cameroun Dist.
+ING-017,Poulet fermier (entier),17.0,kg,2500.0,5.89,2026-02-15,Marché Central Douala
+ING-018,Bœuf (cuisse),5.02,kg,3500.0,3.32,2026-02-04,Coopérative Pêcheurs Limbé
+ING-019,Porc (côtelettes),62.15,kg,3000.0,9.41,2025-10-20,Brasseries du Cameroun Dist.
+ING-020,Tilapia frais,47.32,kg,2000.0,7.57,2026-07-24,SABC (Boissons)
+ING-021,Crevettes fraîches,11.1,kg,5000.0,3.24,2025-03-01,Ranch Adamaoua Viandes
+ING-022,Farine de blé,14.95,kg,400.0,7.89,2025-11-18,Marché Central Douala
+ING-023,Sel marin,11.04,kg,150.0,2.4,2026-06-28,Société Agropastorale SARL
+ING-024,Poivre noir moulu,11.79,kg,2000.0,2.46,2025-07-10,Marché Mokolo Yaoundé
+ING-025,Cube Maggi,39.81,unité,50.0,6.76,2025-08-29,Brasseries du Cameroun Dist.
+ING-026,Lait en poudre Nido,21.56,kg,2500.0,2.96,2025-09-10,Ranch Adamaoua Viandes
+ING-027,Sucre raffiné,37.33,kg,600.0,6.76,2026-03-06,Ranch Adamaoua Viandes
+ING-028,Huile végétale raffinée,23.19,L,700.0,6.52,2025-09-25,SOCAPALM Distribution
+ING-029,Citrons verts,26.06,kg,500.0,7.36,2025-09-29,Brasseries du Cameroun Dist.
+ING-030,Haricots blancs secs,17.36,kg,400.0,3.05,2026-04-14,Ferme Avicole Bafang
+ING-031,Eru (feuilles),71.52,kg,2000.0,9.43,2025-01-10,SABC (Boissons)
+ING-032,Mbongo (épice noir),35.96,kg,3000.0,6.97,2025-04-13,Marché Mokolo Yaoundé
+ING-033,Gombo frais,30.17,kg,700.0,6.3,2025-05-16,Ferme Avicole Bafang
+ING-034,Banane douce,65.28,kg,250.0,9.05,2026-01-14,Coopérative Pêcheurs Limbé
+ING-035,Papaye mûre,22.57,kg,300.0,3.26,2026-12-22,Coopérative Pêcheurs Limbé
+ING-036,Ananas frais,54.58,kg,400.0,6.89,2026-11-01,Grossiste Ali Import-Export
+ING-037,Noix de coco,14.05,unité,200.0,2.06,2025-11-03,Marché Mokolo Yaoundé
+ING-038,Chocolat noir 70%,22.57,kg,5000.0,9.51,2025-04-29,Marché Mokolo Yaoundé
+ING-039,Café Arabica torréfié,19.93,kg,4000.0,7.94,2025-10-16,Ranch Adamaoua Viandes
+ING-040,Thé de Ndu feuilles,13.74,kg,3000.0,3.69,2026-12-05,Coopérative Pêcheurs Limbé
